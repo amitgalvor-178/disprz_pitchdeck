@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galvor × Disprz — Influencer Marketing Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --c-ink: #0D0D0D;
+    --c-page: #F5F3EE;
+    --c-card: #FFFFFF;
+    --c-muted: #6B6860;
+    --c-border: rgba(0,0,0,0.10);
+    --c-accent: #1A3D2B;
+    --c-accent2: #D4582A;
+    --c-accent3: #F0E8D6;
+    --c-tag: #E8F0EA;
+    --c-tag-text: #1A3D2B;
+    --c-warn: #FDF3EC;
+    --c-warn-text: #8B3A14;
+    --font-display: 'Merriweather Sans', sans-serif;
+    --font-body: 'Merriweather Sans', sans-serif;
+    --r: 14px;
+    --r-sm: 7px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { font-size: 18px; scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--c-page);
+    color: var(--c-ink);
+    line-height: 1.8;
+    font-size: 1rem;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(245,243,238,0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--c-border);
+    padding: 0 48px;
+    height: 62px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 16px; font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .nav-logo span { color: var(--c-accent2); }
+  .nav-slides { display: flex; gap: 6px; }
+  .nav-dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: rgba(0,0,0,0.15);
+    cursor: pointer; transition: background 0.2s;
+    border: none;
+  }
+  .nav-dot.active { background: var(--c-accent); }
+  .nav-cta {
+    font-family: var(--font-body);
+    font-size: 14px; font-weight: 500;
+    color: var(--c-accent);
+    background: transparent;
+    border: 1px solid var(--c-accent);
+    border-radius: 99px;
+    padding: 7px 18px;
+    cursor: pointer; transition: all 0.2s;
+    text-decoration: none;
+  }
+  .nav-cta:hover { background: var(--c-accent); color: #fff; }
+
+  /* SLIDES */
+  .slides { padding-top: 62px; }
+
+  section {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 100px 48px;
+    position: relative;
+    scroll-margin-top: 62px;
+  }
+
+  .wrap { width: 100%; max-width: 960px; }
+
+  /* SECTION HEADERS */
+  .section-label {
+    font-size: 12px; font-weight: 500; letter-spacing: 0.10em;
+    text-transform: uppercase; color: var(--c-muted);
+    margin-bottom: 14px;
+  }
+  .section-h {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700; line-height: 1.15;
+    margin-bottom: 20px;
+  }
+  .section-sub {
+    font-size: 18px; font-weight: 300; color: var(--c-muted);
+    max-width: 580px; line-height: 1.85;
+    margin-bottom: 56px;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--c-card);
+    border: 1px solid var(--c-border);
+    border-radius: var(--r);
+    padding: 28px 32px;
+  }
+
+  /* GRIDS */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+  @media (max-width: 720px) {
+    html { font-size: 16px; }
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    section { padding: 72px 24px; }
+    nav { padding: 0 24px; }
+  }
+
+  /* PROGRESS */
+  .progress-bar {
+    position: fixed; top: 0; left: 0; height: 3px;
+    background: var(--c-accent2);
+    z-index: 200;
+    transition: width 0.1s;
+  }
+
+  /* ===== SLIDE 1: HERO ===== */
+  #s1 { background: var(--c-ink); }
+  .hero-eyebrow {
+    font-size: 13px; font-weight: 400;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.07em; text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .hero-line { width: 44px; height: 3px; background: var(--c-accent2); margin-bottom: 44px; }
+  .hero-h1 {
+    font-family: var(--font-display);
+    font-size: clamp(48px, 7vw, 80px);
+    font-weight: 800; line-height: 1.0;
+    color: #fff; margin-bottom: 36px;
+  }
+  .hero-h1 em { color: #8EC98A; font-style: normal; }
+  .hero-sub {
+    font-size: 19px; font-weight: 300;
+    color: rgba(255,255,255,0.60);
+    max-width: 540px; line-height: 1.85;
+    margin-bottom: 56px;
+  }
+  .hero-meta { display: flex; gap: 36px; flex-wrap: wrap; }
+  .hero-meta-label {
+    font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: rgba(255,255,255,0.35); margin-bottom: 5px;
+  }
+  .hero-meta-value {
+    font-family: var(--font-display);
+    font-size: 16px; font-weight: 600;
+    color: rgba(255,255,255,0.85);
+  }
+
+  /* ===== SLIDE 2: PROBLEM ===== */
+  #s2 { background: var(--c-page); }
+  .problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .problem-card {
+    background: var(--c-card); border: 1px solid var(--c-border);
+    border-radius: var(--r); padding: 28px;
+  }
+  .problem-card.highlight { background: var(--c-ink); border-color: transparent; }
+  .problem-card .num {
+    font-family: var(--font-display);
+    font-size: 42px; font-weight: 800;
+    color: var(--c-accent2); line-height: 1; margin-bottom: 10px;
+  }
+  .problem-card.highlight .num { color: #8EC98A; }
+  .problem-card .ptitle {
+    font-family: var(--font-display);
+    font-size: 17px; font-weight: 600; margin-bottom: 10px;
+  }
+  .problem-card.highlight .ptitle { color: #fff; }
+  .problem-card .pbody { font-size: 15px; font-weight: 300; color: var(--c-muted); line-height: 1.75; }
+  .problem-card.highlight .pbody { color: rgba(255,255,255,0.60); }
+
+  /* ===== SLIDE 3: TRAP ===== */
+  #s3 { background: #1A1208; }
+  #s3 .section-h { color: #fff; }
+  #s3 .section-sub { color: rgba(255,255,255,0.50); }
+  #s3 .section-label { color: rgba(255,255,255,0.30); }
+  .trap-row {
+    display: flex; border-radius: var(--r); overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.10); margin-bottom: 18px;
+  }
+  .trap-col { flex: 1; padding: 28px 32px; }
+  .trap-col.bad { background: rgba(212,88,42,0.14); border-right: 1px solid rgba(255,255,255,0.07); }
+  .trap-col.good { background: rgba(26,61,43,0.45); }
+  .trap-col-label {
+    font-size: 12px; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; margin-bottom: 14px;
+  }
+  .trap-col.bad .trap-col-label { color: #D4582A; }
+  .trap-col.good .trap-col-label { color: #8EC98A; }
+  .trap-col h3 { font-family: var(--font-display); font-size: 20px; font-weight: 700; margin-bottom: 14px; color: #fff; }
+  .trap-list { list-style: none; padding: 0; }
+  .trap-list li {
+    font-size: 15px; font-weight: 300; line-height: 1.75;
+    color: rgba(255,255,255,0.58); padding-left: 18px;
+    position: relative; margin-bottom: 6px;
+  }
+  .trap-list li::before { content: '—'; position: absolute; left: 0; color: rgba(255,255,255,0.22); }
+  .trap-note {
+    padding: 20px 26px; background: rgba(255,255,255,0.05);
+    border-radius: var(--r); border: 1px solid rgba(255,255,255,0.09);
+  }
+  .trap-note p { font-size: 15px; color: rgba(255,255,255,0.52); line-height: 1.80; }
+  .trap-note strong { color: rgba(255,255,255,0.78); font-weight: 500; }
+
+  /* ===== SLIDE 4: APPROACH ===== */
+  #s4 { background: var(--c-page); }
+  .approach-banner {
+    background: var(--c-accent); border-radius: var(--r);
+    padding: 30px 36px; margin-bottom: 26px;
+  }
+  .approach-banner h3 { font-family: var(--font-display); font-size: 21px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+  .approach-banner p { font-size: 16px; font-weight: 300; color: rgba(255,255,255,0.68); line-height: 1.80; }
+  .track-card { border-radius: var(--r); padding: 26px 30px; border: 1px solid var(--c-border); }
+  .track-card.track-a { background: #EEF6F1; border-color: rgba(26,61,43,0.14); }
+  .track-card.track-b { background: #FDF3EC; border-color: rgba(212,88,42,0.14); }
+  .track-badge {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 99px; padding: 4px 12px; margin-bottom: 14px;
+  }
+  .track-a .track-badge { background: rgba(26,61,43,0.12); color: #1A3D2B; }
+  .track-b .track-badge { background: rgba(212,88,42,0.12); color: #8B3A14; }
+  .track-title { font-family: var(--font-display); font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+  .track-a .track-title { color: #1A3D2B; }
+  .track-b .track-title { color: #8B3A14; }
+  .track-body { font-size: 15px; font-weight: 300; line-height: 1.80; color: #555; margin-bottom: 16px; }
+  .track-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+  .pill { font-size: 13px; padding: 4px 12px; border-radius: 99px; font-weight: 400; }
+  .track-a .pill { background: rgba(26,61,43,0.10); color: #1A3D2B; }
+  .track-b .pill { background: rgba(212,88,42,0.10); color: #8B3A14; }
+
+  /* ===== SLIDE 5: VS ===== */
+  #s5 { background: var(--c-page); }
+  .vs-header { display: grid; grid-template-columns: 1fr 90px 1fr; }
+  .vs-col-title {
+    font-family: var(--font-display); font-size: 17px; font-weight: 700;
+    text-align: center; padding: 16px 22px;
+    border-radius: var(--r-sm) var(--r-sm) 0 0;
+  }
+  .vs-col-title.galvor { background: var(--c-accent); color: #fff; }
+  .vs-col-title.pipe { background: #EAEAEA; color: #666; }
+  .vs-center-label { text-align: center; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; color: var(--c-muted); text-transform: uppercase; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; }
+  .vs-row { display: grid; grid-template-columns: 1fr 90px 1fr; align-items: stretch; border-bottom: 1px solid var(--c-border); }
+  .vs-row:first-child { border-top: 1px solid var(--c-border); }
+  .vs-cell { padding: 16px 22px; font-size: 15px; font-weight: 300; line-height: 1.70; color: #333; }
+  .vs-cell.g-cell { background: rgba(26,61,43,0.04); font-weight: 400; color: #1A3D2B; }
+  .vs-cell.p-cell { color: var(--c-muted); }
+  .vs-label { padding: 16px 0; font-size: 12px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--c-muted); text-align: center; display: flex; align-items: center; justify-content: center; }
+  .vs-note {
+    margin-top: 22px; padding: 18px 22px;
+    background: #EEF6F1; border-radius: var(--r);
+    font-size: 15px; font-weight: 300; color: #1A3D2B; line-height: 1.80;
+  }
+  .vs-note strong { font-weight: 500; }
+
+  /* ===== SLIDE 6: CONTENT FORMATS ===== */
+  #s6 { background: var(--c-page); }
+  .format-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .format-card {
+    background: var(--c-card); border: 1px solid var(--c-border);
+    border-radius: var(--r); padding: 26px 30px;
+    position: relative; overflow: hidden;
+  }
+  .format-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 4px; height: 100%;
+  }
+  .format-card.fa::before { background: #1A3D2B; }
+  .format-card.fb::before { background: #D4582A; }
+  .format-card.fc::before { background: #185FA5; }
+  .format-card.fd::before { background: #854F0B; }
+  .format-num {
+    font-family: var(--font-display);
+    font-size: 13px; font-weight: 700; letter-spacing: 0.06em;
+    text-transform: uppercase; margin-bottom: 10px;
+  }
+  .format-card.fa .format-num { color: #1A3D2B; }
+  .format-card.fb .format-num { color: #D4582A; }
+  .format-card.fc .format-num { color: #185FA5; }
+  .format-card.fd .format-num { color: #854F0B; }
+  .format-title { font-family: var(--font-display); font-size: 19px; font-weight: 700; margin-bottom: 10px; }
+  .format-track { display: inline-block; font-size: 12px; font-weight: 500; border-radius: 99px; padding: 3px 10px; margin-bottom: 12px; }
+  .fa .format-track, .fc .format-track, .fd .format-track { background: #EEF6F1; color: #1A3D2B; }
+  .fb .format-track { background: #FDF3EC; color: #8B3A14; }
+  .format-body { font-size: 15px; font-weight: 300; line-height: 1.80; color: #444; margin-bottom: 14px; }
+  .format-why {
+    background: #F5F3EE; border-radius: 8px; padding: 12px 16px;
+    font-size: 14px; font-weight: 400; color: var(--c-muted); line-height: 1.70;
+  }
+  .format-why strong { font-weight: 500; color: var(--c-ink); }
+  .format-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+  .ftag { font-size: 13px; padding: 3px 10px; border-radius: 99px; background: rgba(0,0,0,0.05); color: var(--c-muted); }
+
+  /* ===== SLIDE 7: PRECEDENTS ===== */
+  #s7 { background: var(--c-page); }
+  #s7 .section-h { color: var(--c-ink); }
+  #s7 .section-sub { color: var(--c-muted); }
+  #s7 .section-label { color: var(--c-muted); }
+  .prec-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 32px; }
+  .prec-tab {
+    font-size: 14px; font-weight: 500; padding: 8px 18px;
+    border-radius: 99px; cursor: pointer; border: 1px solid var(--c-border);
+    background: var(--c-card); color: var(--c-muted); transition: all 0.18s;
+  }
+  .prec-tab.active { background: var(--c-accent); color: #fff; border-color: var(--c-accent); }
+  .prec-panel { display: none; }
+  .prec-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .prec-card {
+    background: var(--c-card); border: 1px solid var(--c-border);
+    border-radius: var(--r); padding: 24px 28px;
+  }
+  .prec-logo-row {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+  }
+  .prec-logo-badge {
+    font-family: var(--font-display); font-size: 13px; font-weight: 700;
+    padding: 5px 14px; border-radius: 6px; letter-spacing: 0.02em;
+  }
+  .prec-logo-badge.notion { background: #000; color: #fff; }
+  .prec-logo-badge.hubspot { background: #FF7A59; color: #fff; }
+  .prec-logo-badge.miro { background: #FFD02F; color: #050038; }
+  .prec-logo-badge.sap { background: #0070F2; color: #fff; }
+  .prec-logo-badge.adobe { background: #FA0F00; color: #fff; }
+  .prec-logo-badge.sprinklr { background: #2B5BE0; color: #fff; }
+  .prec-logo-badge.monday { background: #FF3750; color: #fff; }
+  .prec-format-tag {
+    font-size: 12px; font-weight: 500; padding: 3px 10px;
+    border-radius: 99px; background: #EEF6F1; color: #1A3D2B;
+    letter-spacing: 0.04em;
+  }
+  .prec-title { font-family: var(--font-display); font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+  .prec-body { font-size: 15px; font-weight: 300; color: #444; line-height: 1.78; margin-bottom: 16px; }
+  .prec-stat {
+    background: #F5F3EE; border-radius: 8px; padding: 12px 16px;
+    display: flex; align-items: baseline; gap: 10px;
+  }
+  .prec-stat-num { font-family: var(--font-display); font-size: 22px; font-weight: 800; color: var(--c-accent); white-space: nowrap; }
+  .prec-stat-label { font-size: 13px; font-weight: 300; color: var(--c-muted); line-height: 1.55; }
+  .prec-link {
+    display: inline-flex; align-items: center; gap: 5px;
+    margin-top: 14px; font-size: 13px; font-weight: 500;
+    color: var(--c-accent); text-decoration: none;
+  }
+  .prec-link:hover { text-decoration: underline; }
+
+  /* ===== SLIDE 8: METRICS ===== */
+  #s8 { background: var(--c-ink); }
+  #s7 .section-h { color: #fff; }
+  #s7 .section-sub { color: rgba(255,255,255,0.50); }
+  #s7 .section-label { color: rgba(255,255,255,0.30); }
+  /* ===== SLIDE 8: METRICS ===== */
+  #s8 { background: var(--c-ink); }
+  #s8 .section-h { color: #fff; }
+  #s8 .section-sub { color: rgba(255,255,255,0.50); }
+  #s8 .section-label { color: rgba(255,255,255,0.30); }
+  .metric-card {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--r); padding: 24px 26px;
+  }
+  .metric-num {
+    font-family: var(--font-display);
+    font-size: 38px; font-weight: 800; line-height: 1; margin-bottom: 8px;
+  }
+  .metric-card:nth-child(1) .metric-num { color: #8EC98A; }
+  .metric-card:nth-child(2) .metric-num { color: #F0A875; }
+  .metric-card:nth-child(3) .metric-num { color: #75B8F0; }
+  .metric-card:nth-child(4) .metric-num { color: #D48AF0; }
+  .metric-title { font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.80); margin-bottom: 5px; }
+  .metric-note { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.38); line-height: 1.65; }
+  .roi-box {
+    margin-top: 26px; background: rgba(142,201,138,0.09);
+    border: 1px solid rgba(142,201,138,0.22); border-radius: var(--r);
+    padding: 24px 30px; display: flex; align-items: center; gap: 28px; flex-wrap: wrap;
+  }
+  .roi-box-text { flex: 1; min-width: 220px; }
+  .roi-box-text h3 { font-family: var(--font-display); font-size: 18px; font-weight: 700; color: #8EC98A; margin-bottom: 8px; }
+  .roi-box-text p { font-size: 15px; font-weight: 300; color: rgba(255,255,255,0.50); line-height: 1.75; }
+  .roi-box-num { font-family: var(--font-display); font-size: 30px; font-weight: 800; color: #fff; white-space: nowrap; }
+  .roi-box-num span { font-size: 13px; color: rgba(255,255,255,0.35); display: block; text-align: right; }
+
+  /* ===== SLIDE 9: TIMELINE ===== */
+  #s9 { background: var(--c-page); }
+  .timeline { display: flex; flex-direction: column; gap: 14px; }
+  .tl-month { border-radius: var(--r); overflow: hidden; border: 1px solid var(--c-border); }
+  .tl-month-header {
+    padding: 16px 24px; display: flex; align-items: center; gap: 14px;
+    cursor: pointer; background: var(--c-card);
+  }
+  .tl-month-header:hover { background: #F0EEE9; }
+  .tl-month-badge { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; }
+  .m1 .tl-month-badge { background: #EEF6F1; color: #1A3D2B; }
+  .m2 .tl-month-badge { background: #FDF3EC; color: #8B3A14; }
+  .m3 .tl-month-badge { background: #EBF3FC; color: #0C447C; }
+  .tl-month-title { font-family: var(--font-display); font-size: 17px; font-weight: 700; flex: 1; }
+  .tl-toggle { font-size: 20px; color: var(--c-muted); transition: transform 0.2s; }
+  .tl-month-body { display: none; padding: 0 24px 18px; background: var(--c-card); border-top: 1px solid var(--c-border); }
+  .tl-month-body.open { display: block; }
+  .tl-week { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--c-border); }
+  .tl-week:last-child { border-bottom: none; }
+  .tl-wnum { font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--c-muted); min-width: 36px; padding-top: 2px; }
+  .tl-wcontent { flex: 1; }
+  .tl-whead { font-size: 16px; font-weight: 500; margin-bottom: 5px; }
+  .tl-wbody { font-size: 14px; font-weight: 300; color: var(--c-muted); line-height: 1.75; }
+
+  /* ===== SLIDE 10: CTA ===== */
+  #s10 { background: var(--c-accent); }
+  #s10 .section-h { color: #fff; }
+  #s10 .section-sub { color: rgba(255,255,255,0.58); }
+  #s10 .section-label { color: rgba(255,255,255,0.32); }
+  .cta-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 44px; }
+  .cta-card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: var(--r); padding: 24px 26px; }
+  .cta-card-num { font-family: var(--font-display); font-size: 30px; font-weight: 800; color: #8EC98A; line-height: 1; margin-bottom: 10px; }
+  .cta-card-title { font-size: 16px; font-weight: 500; color: rgba(255,255,255,0.85); margin-bottom: 8px; }
+  .cta-card-body { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.48); line-height: 1.75; }
+  .cta-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+  .cta-btn {
+    font-family: var(--font-body); font-size: 16px; font-weight: 500;
+    padding: 14px 30px; border-radius: 99px;
+    cursor: pointer; transition: all 0.2s; text-decoration: none; border: none;
+  }
+  .cta-btn.primary { background: #fff; color: var(--c-accent); }
+  .cta-btn.primary:hover { background: #E8F0EA; }
+  .cta-btn.secondary { background: transparent; color: rgba(255,255,255,0.68); border: 1px solid rgba(255,255,255,0.24); }
+  .cta-btn.secondary:hover { background: rgba(255,255,255,0.10); color: #fff; }
+  .galvor-footer { margin-top: 60px; font-size: 13px; color: rgba(255,255,255,0.28); text-align: center; letter-spacing: 0.07em; }
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progress"></div>
+
+<nav>
+  <div class="nav-logo">GALVOR <span>×</span> DISPRZ</div>
+  <div class="nav-slides" id="navDots"></div>
+  <a href="#s10" class="nav-cta">Let's talk →</a>
+</nav>
+
+<div class="slides">
+
+<!-- SLIDE 1: HERO -->
+<section id="s1">
+  <div class="wrap">
+    <p class="hero-eyebrow">Galvor AI · Influencer Marketing · March 2026</p>
+    <div class="hero-line"></div>
+    <h1 class="hero-h1">Beyond PPC.<br><em>Content that closes.</em></h1>
+    <p class="hero-sub">A B2B influencer strategy for Disprz — combining peer-driven UGC, LinkedIn Top Voices, and precision ad amplification to move CHROs and L&D Heads through your pipeline.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <div class="hero-meta-label">Segments</div>
+        <div class="hero-meta-value">Enterprise & Mid-Market</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="hero-meta-label">Geographies</div>
+        <div class="hero-meta-value">India · ME · SEA</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="hero-meta-label">Pilot</div>
+        <div class="hero-meta-value">12 Weeks</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="hero-meta-label">Pipeline target</div>
+        <div class="hero-meta-value">12–18 Demos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 2: PROBLEM -->
+<section id="s2">
+  <div class="wrap">
+    <p class="section-label">The challenge</p>
+    <h2 class="section-h">Reaching CHROs is hard.<br>Convincing them is harder.</h2>
+    <p class="section-sub">Disprz sells a high-ticket platform into a buying committee that doesn't respond to banners. They need peer proof — not impressions.</p>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="num">4–7</div>
+        <div class="ptitle">Stakeholders per deal</div>
+        <div class="pbody">CLO, CHRO, VP L&D, IT, Procurement. Each needs a different proof point. One ad format can't speak to all of them.</div>
+      </div>
+      <div class="problem-card">
+        <div class="num">#1</div>
+        <div class="ptitle">Trust driver in B2B SaaS</div>
+        <div class="pbody">Peer recommendation from a credible CHRO or L&D Head outperforms any paid creative. Buyers trust buyers — not brand ads.</div>
+      </div>
+      <div class="problem-card highlight">
+        <div class="num">Long</div>
+        <div class="ptitle">Consideration cycles</div>
+        <div class="pbody">High-ACV decisions require sustained presence across the funnel. You need content that nurtures trust over weeks — not just clicks.</div>
+      </div>
+      <div class="problem-card">
+        <div class="num">3</div>
+        <div class="ptitle">Competitive fronts</div>
+        <div class="pbody">Cornerstone, Docebo, 360Learning are already active on LinkedIn. Being visible in "LXP vs LMS" conversations is non-negotiable.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 3: PPC VS INFLUENCE -->
+<section id="s3">
+  <div class="wrap">
+    <p class="section-label">The opportunity</p>
+    <h2 class="section-h">PPC drives traffic.<br>Influence drives conviction.</h2>
+    <p class="section-sub">Paid search has its place. But for a platform like Disprz, it's rarely the decision-maker. Here's how the two approaches compare.</p>
+    <div class="trap-row">
+      <div class="trap-col bad">
+        <div class="trap-col-label">PPC alone</div>
+        <h3>Buys attention</h3>
+        <ul class="trap-list">
+          <li>Clicks from intent-matched queries</li>
+          <li>Stops when budget stops</li>
+          <li>No content asset created</li>
+          <li>No brand equity built</li>
+          <li>Weak for high-ACV decisions</li>
+          <li>Limited peer trust signal</li>
+        </ul>
+      </div>
+      <div class="trap-col good">
+        <div class="trap-col-label">Galvor — Influencer + Ads</div>
+        <h3>Builds conviction</h3>
+        <ul class="trap-list">
+          <li>Peer content that lives on permanently</li>
+          <li>Organic reach compounds over time</li>
+          <li>Every post is a content asset</li>
+          <li>LinkedIn ads amplify the best content</li>
+          <li>CHRO-level comments = social proof</li>
+          <li>Works at TOFU, MOFU, and BOFU</li>
+        </ul>
+      </div>
+    </div>
+    <div class="trap-note">
+      <p><strong>Galvor's view:</strong> PPC and influencer marketing aren't mutually exclusive. But influencer content creates durable assets that ads alone structurally cannot. We can co-exist with a PPC programme — or show you why this approach alone moves more pipeline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 4: TWO TRACKS -->
+<section id="s4">
+  <div class="wrap">
+    <p class="section-label">Our approach</p>
+    <h2 class="section-h">Two tracks.<br>One pipeline goal.</h2>
+    <p class="section-sub">A dual-track model: real customers in their own voice, and LinkedIn Top Voices amplifying the category. Both feed the same demo pipeline.</p>
+    <div class="approach-banner">
+      <h3>The core insight: content creation IS the ad strategy</h3>
+      <p>We don't just spend ad budget boosting brand posts. We create credible, peer-driven content first — then use LinkedIn Thought Leadership Ads to get that content in front of exactly the right decision-makers. The influencer post is the ad.</p>
+    </div>
+    <div class="grid-2">
+      <div class="track-card track-a">
+        <span class="track-badge">Track A — UGC</span>
+        <div class="track-title">Existing customers, their voice</div>
+        <div class="track-body">CHROs and L&D Heads at Swiggy, HDFC, Bajaj write "we use Disprz — here's what changed." No fee. Maximum credibility. Boosted via LinkedIn Thought Leadership Ads to their peer network.</div>
+        <div class="track-pills">
+          <span class="pill">Zero cash cost</span>
+          <span class="pill">Highest trust</span>
+          <span class="pill">MOFU / BOFU</span>
+          <span class="pill">Advisory model</span>
+        </div>
+      </div>
+      <div class="track-card track-b">
+        <span class="track-badge">Track B — Top Voices</span>
+        <div class="track-title">Paid LinkedIn thought leaders</div>
+        <div class="track-body">L&D practitioners, HR tech commentators, and operators with 10K–50K ICP followers. Educational content featuring Disprz — comparisons, frameworks, co-hosted webinars. #ad disclosure per ASCI.</div>
+        <div class="track-pills">
+          <span class="pill">Paid (scoped per creator)</span>
+          <span class="pill">Broad ICP reach</span>
+          <span class="pill">TOFU / MOFU</span>
+          <span class="pill">#sponsored</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 5: VS -->
+<section id="s5">
+  <div class="wrap">
+    <p class="section-label">Honest comparison</p>
+    <h2 class="section-h">How we stack up<br>against a PPC approach</h2>
+    <p class="section-sub">Two different tools. Here's what each delivers for a high-ACV B2B SaaS platform selling to CHROs.</p>
+    <div style="background: var(--c-card); border: 1px solid var(--c-border); border-radius: var(--r); overflow: hidden;">
+      <div class="vs-header">
+        <div class="vs-col-title galvor">Galvor — Influencer + Ads</div>
+        <div></div>
+        <div class="vs-col-title pipe">PPC Agency</div>
+      </div>
+      <div class="vs-row">
+        <div class="vs-cell g-cell">Peer-reviewed content from real CHROs</div>
+        <div class="vs-label">Trust</div>
+        <div class="vs-cell p-cell">Ad copy from brand — no peer signal</div>
+      </div>
+      <div class="vs-row">
+        <div class="vs-cell g-cell">Content assets live and compound organically</div>
+        <div class="vs-label">Longevity</div>
+        <div class="vs-cell p-cell">Stops the moment budget stops</div>
+      </div>
+      <div class="vs-row">
+        <div class="vs-cell g-cell">Thought Leadership Ads — native, personal profile</div>
+        <div class="vs-label">Ad format</div>
+        <div class="vs-cell p-cell">Google Search + LinkedIn Sponsored (brand page)</div>
+      </div>
+      <div class="vs-row">
+        <div class="vs-cell g-cell">TOFU + MOFU + BOFU — full funnel</div>
+        <div class="vs-label">Funnel</div>
+        <div class="vs-cell p-cell">Primarily BOFU (intent-based search)</div>
+      </div>
+      <div class="vs-row">
+        <div class="vs-cell g-cell">Webinars, roundtables, carousels, report amplification</div>
+        <div class="vs-label">Content</div>
+        <div class="vs-cell p-cell">No content created — ad budget only</div>
+      </div>
+      <div class="vs-row" style="border-bottom: none;">
+        <div class="vs-cell g-cell">Demo pipeline + MQL + branded search lift</div>
+        <div class="vs-label">KPIs</div>
+        <div class="vs-cell p-cell">Clicks, CTR, CPC, conversion rate</div>
+      </div>
+    </div>
+    <div class="vs-note">
+      <strong>Our recommendation:</strong> If Disprz is running PPC, Galvor is additive — not competing. PPC captures existing demand; influencers create new demand. The ideal stack runs both. But if marginal budget needs to go one place, influencer content delivers compounding ROI that PPC structurally cannot.
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 6: CONTENT FORMATS -->
+<section id="s6">
+  <div class="wrap">
+    <p class="section-label">Content formats</p>
+    <h2 class="section-h">What we actually create.<br>Not just what we boost.</h2>
+    <p class="section-sub">Four high-ROI content formats for a high-ticket B2B SaaS platform. Ranked by expected pipeline impact.</p>
+    <div class="format-grid">
+
+      <div class="format-card fa">
+        <div class="format-num">01 — Highest ROI</div>
+        <div class="format-title">Co-created case story</div>
+        <span class="format-track">Track A — UGC</span>
+        <div class="format-body">A current Disprz customer — an L&D Head at Swiggy or CHRO at HDFC — writes "We implemented Disprz. Here's what changed." In their own voice. LinkedIn carousel or short video. Not a PDF, not a brand case study.</div>
+        <div class="format-why"><strong>Why it works:</strong> Peer-to-peer trust is the #1 B2B SaaS purchase driver. A real user writing in their own voice beats 10 sponsored posts combined.</div>
+        <div class="format-tags">
+          <span class="ftag">LinkedIn carousel</span>
+          <span class="ftag">Short video</span>
+          <span class="ftag">Thought Leadership Ads</span>
+        </div>
+      </div>
+
+      <div class="format-card fb">
+        <div class="format-num">02 — High reach</div>
+        <div class="format-title">Co-hosted webinar</div>
+        <span class="format-track">Track B — Top Voices</span>
+        <div class="format-body">Disprz + a Tier 1 L&D influencer run a live session: "AI in frontline learning" or "90-day onboarding at scale." Promoted via LinkedIn Sponsored Content + Lead Gen Form for registration. Recorded for repurposing.</div>
+        <div class="format-why"><strong>Why it works:</strong> The influencer's audience registers, attends, and goes into Disprz's pipeline. Webinar replay becomes evergreen content.</div>
+        <div class="format-tags">
+          <span class="ftag">LinkedIn Live / Zoom</span>
+          <span class="ftag">Lead Gen Forms</span>
+          <span class="ftag">Evergreen clips</span>
+        </div>
+      </div>
+
+      <div class="format-card fc">
+        <div class="format-num">03 — Category play</div>
+        <div class="format-title">Report amplification</div>
+        <span class="format-track">Track B — Top Voices</span>
+        <div class="format-body">Disprz publishes the State of Workplace Learning Report. 5–6 Top Voices share their own take on the data — not a repost, their original commentary. Boosted as Sponsored Content to ICP decision-makers.</div>
+        <div class="format-why"><strong>Why it works:</strong> Distributes Disprz's data through trusted voices. Positions Disprz as the L&D intelligence source, not just a vendor.</div>
+        <div class="format-tags">
+          <span class="ftag">LinkedIn posts</span>
+          <span class="ftag">Sponsored Content</span>
+          <span class="ftag">Original commentary</span>
+        </div>
+      </div>
+
+      <div class="format-card fd">
+        <div class="format-num">04 — Multi-touch</div>
+        <div class="format-title">CHRO roundtable series</div>
+        <span class="format-track">Track A — UGC</span>
+        <div class="format-body">4–5 existing Disprz clients (CHROs / L&D Heads) join a virtual roundtable. Recorded. Each participant posts their own clip organically. Retargeted viewers see a direct demo CTA within 7 days.</div>
+        <div class="format-why"><strong>Why it works:</strong> One recording produces 4–5 organic posts, each from a different C-suite voice. Near-zero incremental cost after recording. Retargeting closes the loop.</div>
+        <div class="format-tags">
+          <span class="ftag">4–5 organic clips</span>
+          <span class="ftag">Retargeting</span>
+          <span class="ftag">Demo CTA</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 7: PRECEDENTS -->
+<section id="s7">
+  <div class="wrap">
+    <p class="section-label">Proof it works</p>
+    <h2 class="section-h" style="color:#0D0D0D;">SaaS companies that did<br>exactly this — and won.</h2>
+    <p class="section-sub">Each format has been proven by a well-known B2B SaaS company. These are the benchmarks.</p>
+
+    <div class="prec-tabs">
+      <button class="prec-tab active" onclick="showPrec('ugc', this)">Co-created UGC</button>
+      <button class="prec-tab" onclick="showPrec('webinar', this)">Co-hosted webinar</button>
+      <button class="prec-tab" onclick="showPrec('report', this)">Report amplification</button>
+      <button class="prec-tab" onclick="showPrec('roundtable', this)">Roundtable / multi-voice</button>
+    </div>
+
+    <!-- UGC -->
+    <div class="prec-panel active" id="prec-ugc">
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge notion">Notion</span>
+          <span class="prec-format-tag">LinkedIn Creator Campaign</span>
+        </div>
+        <div class="prec-title">50+ creators posted simultaneously — 900+ organic UGC posts followed</div>
+        <div class="prec-body">Notion activated 50+ LinkedIn creators for the "Notion Faces" launch. Each creator posted their own take on the feature. The cascade was immediate — over 900 additional posts from users outside the campaign, sharing their own versions organically. Called "the biggest LinkedIn Creator campaign ever."</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">900+</div>
+          <div class="prec-stat-label">organic UGC posts from users outside the campaign — pure peer amplification</div>
+        </div>
+        <a class="prec-link" href="https://newsletter.creatormatch.com/p/behind-the-scenes-of-notion-s-biggest-marketing-campaign-of-2025" target="_blank">Read the full case study →</a>
+      </div>
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge hubspot">HubSpot</span>
+          <span class="prec-format-tag">Customer-led community</span>
+        </div>
+        <div class="prec-title">Customer voices drove HubSpot from the edge of the G2 grid to #1 CRM</div>
+        <div class="prec-body">HubSpot's rise to the top of the G2 CRM grid was built on a foundation of customers writing, posting, and talking about the product in their own voice. Their community and UGC engine meant that searches for HubSpot returned user content, not brand content — the most credible possible signal for a B2B buyer researching a purchase.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">#1</div>
+          <div class="prec-stat-label">CRM on G2 — driven by customer voice and community-generated content</div>
+        </div>
+        <a class="prec-link" href="https://business.linkedin.com/marketing-solutions/case-studies/hubspot-and-linkedin" target="_blank">Read the LinkedIn case study →</a>
+      </div>
+    </div>
+
+    <!-- WEBINAR -->
+    <div class="prec-panel" id="prec-webinar">
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge hubspot">HubSpot INBOUND</span>
+          <span class="prec-format-tag">LinkedIn + Lead Gen Forms</span>
+        </div>
+        <div class="prec-title">40% conversion from event page visit to registration using LinkedIn targeting</div>
+        <div class="prec-body">HubSpot's INBOUND 2021 event used LinkedIn Sponsored Content targeting lookalike audiences from previous attendees, combined with matched audience exclusions. Two months of running campaigns generated thousands of registration page visits — converting at 40%, far above industry norms for event sign-ups.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">40%</div>
+          <div class="prec-stat-label">conversion rate from event page visit to registration — vs. typical 5–15% for B2B events</div>
+        </div>
+        <a class="prec-link" href="https://www.hubspot.com/case-studies/inbound-by-hubspot" target="_blank">Read the full case study →</a>
+      </div>
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge miro" style="color:#050038">Miro</span>
+          <span class="prec-format-tag">ICP-matched micro-influencers</span>
+        </div>
+        <div class="prec-title">10% CTR and $0.47 CPC with ICP-matched LinkedIn creators</div>
+        <div class="prec-body">Miro partnered with micro-influencers like David Pereira, Alec Fullmer, and Ruben Cespedes — all with audiences matching their ICP — to create authentic content across LinkedIn and private communities. The tight ICP fit produced dramatically better performance than broad paid spend.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">$0.47</div>
+          <div class="prec-stat-label">cost-per-click with 10% CTR — vs. LinkedIn average CPC of $5–$10 for B2B</div>
+        </div>
+        <a class="prec-link" href="https://inbeat.agency/blog/b2b-saas-marketing-strategies" target="_blank">Read the campaign breakdown →</a>
+      </div>
+    </div>
+
+    <!-- REPORT -->
+    <div class="prec-panel" id="prec-report">
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge sap">SAP</span>
+          <span class="prec-format-tag">LinkedIn influencer series</span>
+        </div>
+        <div class="prec-title">80M reach and 1.5M+ engagements from a LinkedIn influencer series</div>
+        <div class="prec-body">SAP collaborated with industry influencers on LinkedIn to create a series of live video interviews, podcasts, and long-form posts on digital transformation and innovation. Influencers shared their own views on SAP's solutions — not scripted testimonials. The authentic, expert commentary at scale produced reach that no brand content budget could match.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">80M</div>
+          <div class="prec-stat-label">people reached with 1.5M+ engagements — from influencer-driven thought leadership</div>
+        </div>
+        <a class="prec-link" href="https://blog.keyscouts.com/b2b-influencer-marketing" target="_blank">Read the case study →</a>
+      </div>
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge adobe">Adobe</span>
+          <span class="prec-format-tag">Influencer content programme</span>
+        </div>
+        <div class="prec-title">2× engagement and 150% more LinkedIn form completions vs. brand campaigns</div>
+        <div class="prec-body">Adobe ran an influencer programme around its analytics and customer experience solutions, tapping credible industry voices to create content. The result was direct and measurable: influencer content outperformed Adobe's own campaigns on every engagement metric, and drove significantly more lead captures via LinkedIn Lead Gen Forms.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">150%</div>
+          <div class="prec-stat-label">more LinkedIn Lead Gen Form completions vs. Adobe's previous own-content campaigns</div>
+        </div>
+        <a class="prec-link" href="https://www.toprankmarketing.com/blog/b2b-influencer-marketing-rise/" target="_blank">Read the full breakdown →</a>
+      </div>
+    </div>
+
+    <!-- ROUNDTABLE -->
+    <div class="prec-panel" id="prec-roundtable">
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge sprinklr">Sprinklr</span>
+          <span class="prec-format-tag">Multi-voice LinkedIn campaign</span>
+        </div>
+        <div class="prec-title">"Socialverse" campaign: 5,000 registrations, 23.4M reach — Campaign of the Year</div>
+        <div class="prec-body">Sprinklr ran a multi-voice LinkedIn influencer campaign targeting B2B marketers globally — North America, EMEA, APAC, and ME. Influencers posted both organically and through paid amplification. The campaign dramatically exceeded all benchmarks for reach and engagement, and contributed to a strong pipeline of qualified leads. Internally named "Campaign of the Year."</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">23.4M</div>
+          <div class="prec-stat-label">reach across regions with 5,000+ B2B registrations from a multi-voice influencer programme</div>
+        </div>
+        <a class="prec-link" href="https://www.toprankmarketing.com/blog/b2b-influencer-marketing-rise/" target="_blank">Read the full case study →</a>
+      </div>
+      <div class="prec-card">
+        <div class="prec-logo-row">
+          <span class="prec-logo-badge monday">Monday.com</span>
+          <span class="prec-format-tag">Remote work influencer campaign</span>
+        </div>
+        <div class="prec-title">1,790% organic reach over benchmark — from expert-led content</div>
+        <div class="prec-body">When remote work became the dominant conversation during the pandemic, Monday.com partnered with remote work and productivity influencers to produce expert-led content. The campaign generated 17.9 million in potential reach from brand mentions — against an original target of just 1 million. The multiplier effect came entirely from the credibility of the voices amplifying the brand.</div>
+        <div class="prec-stat">
+          <div class="prec-stat-num">17.9M</div>
+          <div class="prec-stat-label">reach against a 1M target — 1,790% over benchmark through ICP-matched expert content</div>
+        </div>
+        <a class="prec-link" href="https://cherrylanemedia.com/blog/b2b-saas-influencer-marketing" target="_blank">Read the campaign breakdown →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDE 8: METRICS -->
+<section id="s8">
+  <div class="wrap">
+    <p class="section-label" style="color:rgba(255,255,255,0.30)">Expected outcomes</p>
+    <h2 class="section-h">Numbers that matter<br>to your pipeline.</h2>
+    <p class="section-sub">For high-ACV SaaS, we don't optimise for clicks. We track what moves deals.</p>
+    <div class="grid-4" style="margin-bottom: 26px;">
+      <div class="metric-card">
+        <div class="metric-num">12–18</div>
+        <div class="metric-title">Demos over 12 weeks</div>
+        <div class="metric-note">Sourced or influenced by creator content + LinkedIn ads</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">40–60</div>
+        <div class="metric-title">MQLs over 12 weeks</div>
+        <div class="metric-note">Decision-makers with creator touchpoint in attribution</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">2L+</div>
+        <div class="metric-title">ICP impressions</div>
+        <div class="metric-note">CLO, CHRO, VP L&D, Head of Talent across 3 regions</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-num">150+</div>
+        <div class="metric-title">Webinar attendees</div>
+        <div class="metric-note">Across 2 co-hosted webinars — CHRO-level attendees</div>
+      </div>
+    </div>
+    <div class="roi-box">
+      <div class="roi-box-text">
+        <h3>The ROI case</h3>
+        <p>At Disprz's deal size, a single closed deal from this campaign more than justifies 3 months of programme spend. The breakeven is one deal. The upside is 12–18 demos in pipeline.</p>
+      </div>
+      <div>
+        <div class="roi-box-num">1 deal<span>justifies the 3-month pilot</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 9: TIMELINE -->
+<section id="s9">
+  <div class="wrap">
+    <p class="section-label">Execution</p>
+    <h2 class="section-h">12 weeks. Every week<br>accounted for.</h2>
+    <p class="section-sub">A week-by-week content calendar with expected outcomes. Click each month to expand.</p>
+    <div class="timeline">
+
+      <div class="tl-month m1" id="m1">
+        <div class="tl-month-header" onclick="toggleMonth('m1')">
+          <span class="tl-month-badge">Month 1</span>
+          <span class="tl-month-title">Test — activate both tracks, baseline metrics</span>
+          <span class="tl-toggle" id="m1-icon">▾</span>
+        </div>
+        <div class="tl-month-body open" id="m1-body">
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 1</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Setup</div>
+              <div class="tl-wbody">Contracts signed, creator briefs issued, UTM links generated, LinkedIn Campaign Manager configured, ICP audience segments built. No content live yet.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 2</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">2× India Top Voice posts · Lead Gen Forms live</div>
+              <div class="tl-wbody">Educational Disprz-featured LinkedIn posts go live. Sponsored Content campaign activated. Track A: first UGC outreach to 2–3 existing clients begins.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 3</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">1× UGC customer post · Retargeting live</div>
+              <div class="tl-wbody">L&D Head from existing Disprz client publishes organic post. Retargeting ads go live targeting Wk 2 video viewers. Webinar co-promotion begins.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 4</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Co-hosted webinar #1 · 1× UGC carousel</div>
+              <div class="tl-wbody">Webinar with Tier 1 L&D influencer. UGC customer carousel published. Thought Leadership Ad on best UGC post. Month 1 performance report prepared.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-month m2" id="m2">
+        <div class="tl-month-header" onclick="toggleMonth('m2')">
+          <span class="tl-month-badge">Month 2</span>
+          <span class="tl-month-title">Learn — expand ME + SEA, roundtable, scale winners</span>
+          <span class="tl-toggle" id="m2-icon">▾</span>
+        </div>
+        <div class="tl-month-body" id="m2-body">
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 5</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">ME creator activated · 3× Report amplification</div>
+              <div class="tl-wbody">Middle East creator posts (bilingual preferred). 3× India Top Voices share takes on Disprz State of Workplace Learning data. Thought Leadership Ads scaled on best Month 1 post.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 6</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">SEA creator activated · 2nd UGC post (different vertical)</div>
+              <div class="tl-wbody">SEA creator LinkedIn post goes live. Second UGC customer from a different vertical. Lead Gen Forms A/B test: webinar CTA vs. demo CTA.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 7</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Virtual CHRO roundtable recorded</div>
+              <div class="tl-wbody">3–4 existing Disprz clients join virtual roundtable. Recorded for clip production in Month 3. ME creator 2nd post. Retargeting expanded to report download audience.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 8</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">3–4× Roundtable clips posted by participants</div>
+              <div class="tl-wbody">Each roundtable participant posts a clip from their own profile organically. Thought Leadership Ads on best clip. Mid-campaign attribution pull and creator performance review.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-month m3" id="m3">
+        <div class="tl-month-header" onclick="toggleMonth('m3')">
+          <span class="tl-month-badge">Month 3</span>
+          <span class="tl-month-title">Scale — double down on what moved demos</span>
+          <span class="tl-toggle" id="m3-icon">▾</span>
+        </div>
+        <div class="tl-month-body" id="m3-body">
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 9</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Winning format scaled · UGC case story carousel</div>
+              <div class="tl-wbody">Best-performing creator from Month 2 doubled. Premium co-produced UGC case story carousel live. Full retargeting suite across all warm segments.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 10</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Co-hosted webinar #2 · All-region Top Voice posts</div>
+              <div class="tl-wbody">Webinar on "AI in frontline learning." India ×2, ME ×1, SEA ×1 Top Voice posts simultaneously. Lead Gen Forms on webinar registration.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 11</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Final UGC clip · Retargeting sprint · All-region posts</div>
+              <div class="tl-wbody">Final customer video clip edited and boosted. All warm audiences hit with direct demo CTA. Sponsored Content on highest-performing post from entire campaign.</div>
+            </div>
+          </div>
+          <div class="tl-week">
+            <div class="tl-wnum">Wk 12</div>
+            <div class="tl-wcontent">
+              <div class="tl-whead">Campaign close-out · Full attribution report</div>
+              <div class="tl-wbody">Top Voices post retrospective content. Final attribution across all UTM links, Lead Gen Forms, and ad campaigns. 3-month report + Month 4+ scale recommendation delivered to Disprz.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SLIDE 10: CTA -->
+<section id="s10">
+  <div class="wrap">
+    <p class="section-label">Next steps</p>
+    <h2 class="section-h">Start with a<br>3-month pilot.</h2>
+    <p class="section-sub">Low commitment. Full execution. Clear attribution at Week 12 — demo volume, MQL count, CPL per channel, and a scale recommendation.</p>
+    <div class="cta-grid">
+      <div class="cta-card">
+        <div class="cta-card-num">Week 1</div>
+        <div class="cta-card-title">Contracts + setup</div>
+        <div class="cta-card-body">Creator briefs issued, LinkedIn Campaign Manager configured, UTM tracking ready, ICP audience segments built.</div>
+      </div>
+      <div class="cta-card">
+        <div class="cta-card-num">Week 2</div>
+        <div class="cta-card-title">First content live</div>
+        <div class="cta-card-body">2× India Top Voice posts go live. Lead Gen Forms activated. UGC customer outreach begins in parallel.</div>
+      </div>
+      <div class="cta-card">
+        <div class="cta-card-num">Week 12</div>
+        <div class="cta-card-title">Full attribution report</div>
+        <div class="cta-card-body">Demo count, MQL volume, ICP impressions, CPL per channel — and a recommendation for Month 4 scale.</div>
+      </div>
+    </div>
+    <div class="cta-buttons">
+      <a href="mailto:amit@galvor.ai?subject=Disprz%20Pilot%20—%20Let's%20Talk" class="cta-btn primary">Start the conversation →</a>
+      <a href="https://galvor.ai" class="cta-btn secondary">galvor.ai</a>
+    </div>
+    <div class="galvor-footer">GALVOR AI &nbsp;·&nbsp; INFLUENCER & CREATOR MARKETING &nbsp;·&nbsp; GALVOR.AI</div>
+  </div>
+</section>
+
+</div>
+
+<script>
+  const sections = ['s1','s2','s3','s4','s5','s6','s7','s8','s9','s10'];
+  const navDots = document.getElementById('navDots');
+  sections.forEach((id, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'nav-dot' + (i === 0 ? ' active' : '');
+    btn.title = 'Slide ' + (i+1);
+    btn.onclick = () => document.getElementById(id).scrollIntoView({behavior:'smooth'});
+    navDots.appendChild(btn);
+  });
+
+  const dots = navDots.querySelectorAll('.nav-dot');
+  const progress = document.getElementById('progress');
+
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    const pct = total > 0 ? (scrolled / total) * 100 : 0;
+    progress.style.width = pct + '%';
+    sections.forEach((id, i) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= window.innerHeight / 2 && rect.bottom >= window.innerHeight / 2) {
+        dots.forEach(d => d.classList.remove('active'));
+        dots[i].classList.add('active');
+      }
+    });
+  });
+
+  function showPrec(id, btn) {
+    document.querySelectorAll('.prec-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.prec-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('prec-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function toggleMonth(id) {
+    const body = document.getElementById(id + '-body');
+    const icon = document.getElementById(id + '-icon');
+    const open = body.classList.toggle('open');
+    icon.textContent = open ? '▾' : '▸';
+  }
+</script>
+</body>
+</html>
